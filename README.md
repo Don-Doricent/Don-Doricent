@@ -1,100 +1,68 @@
- <h1 align="center">Hi, I'm Don Doricent👋 </h1>
+ # Hey, I'm Don 👋
 
-<h3 align="center">
-Full-Stack Developer • JavaScript • React • Node.js 
-</h3>
+**Frontend Developer | JavaScript • React • WordPress**
 
-<p align="center">
-Building real-world projects, strengthening fundamentals, and documenting the journey daily.
-</p>
+I'm a web developer with experience building websites for real clients. Lately, I've been spending more time with JavaScript and React, learning how to build applications from scratch and getting better at solving problems without relying on tutorials.
 
----
-
-## 👨‍💻 About Me
-
-- 🚧 Currently completing the Scrimba Full-Stack Developer Career Path
-- ⚡ Building projects with JavaScript, React, and Node.js
-- 🌐 Developing websites through Doricent Web Solutions
-- 🧠 Focused on consistent daily improvement and clean code practices
-- 🎯 Goal: Become a professional software developer and transition toward AI engineering
-
----
+I enjoy figuring out how things work, building useful projects, and improving my code along the way.
 
 ## 🛠️ Tech Stack
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=js,html,css,react,nodejs,express,git,github,vscode,linux,wordpress" />
-</p>
+**Frontend:** HTML, CSS, JavaScript, React
 
----
+**Web Development:** WordPress, WooCommerce, Responsive Design
 
-## 📌 Current Focus
+**Tools:** Git, GitHub, VS Code, Vite, Netlify
 
-- Finishing the Scrimba Full-Stack Path
-- Building stronger portfolio projects
-- Improving React and API integration skills
-- Writing cleaner and more maintainable JavaScript
-- Contributing consistently on GitHub
+**Testing:** Playwright
 
----
+## 🚀 Projects
 
-## 📈 GitHub Stats
+### [Tenzies](https://github.com/Don-Doricent/tenzies)
+**React · JavaScript · CSS**
 
-<p align="center">
+A dice game I completed through Scrimba. After finishing the core project, I customized the interface, added interactive styling and animations, and deployed it with Netlify.
 
-<img 
-height="180em" 
-src="https://github-readme-stats.vercel.app/api?username=Don-Doricent&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10" 
-/>
+[Play Tenzies](https://donstenzies.netlify.app/)
 
-<img 
-height="180em" 
-src="https://github-readme-stats.vercel.app/api/top-langs/?username=Don-Doricent&layout=compact&theme=tokyonight&hide_border=true&border_radius=10" 
-/>
+### [Movie Discovery App](https://github.com/Don-Doricent/discovery-app)
+**React · JavaScript**
 
-</p>
+A personal project I'm building to help people discover movies based on their mood. Still a work in progress as I practice building React applications more independently.
 
-<p align="center">
+### [Portfolio Website](https://github.com/Don-Doricent/portfolio-website)
+**HTML · CSS · JavaScript**
 
-<img 
-src="https://streak-stats.demolab.com?user=Don-Doricent&theme=tokyonight&hide_border=true&border_radius=10" 
-/>
+My personal portfolio, featuring websites and projects I've worked on.
 
-</p>
+[View Portfolio](https://dondoricent.netlify.app/)
 
----
+### [Playwright Demos](https://github.com/Don-Doricent/playwright-demos)
+**JavaScript · Playwright**
 
-## 🚀 Featured Projects
+Automated browser tests and QA practice projects, including smoke tests for a client website.
 
-| Project | Description | Tech |
-|---|---|---|
-| Portfolio Website | Personal developer portfolio | HTML, CSS, JS |
-| Scrimba Projects | Collection of course and solo projects | JavaScript |
-| Doricent Web Solutions | Freelance and client development work | WordPress |
-| Playwright Demos | QA automation practice and testing demos | Playwright |
+## 💼 Freelance Work
 
----
+I've worked with small businesses and individual clients to build and launch websites, including:
 
-## 🌐 Connect With Me
+- **Clay & Petal** — An online storefront for a handmade pottery business.
+- **TaylorMade Creations** — A WordPress and WooCommerce jewelry website with a custom order-request workflow.
+- **Bill Harris Art** — An artist's portfolio website.
 
-<p align="left">
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN/">
-<img src="https://skillicons.dev/icons?i=linkedin" />
-</a>
+Working with clients has taught me a lot about troubleshooting, communicating requirements, and finding practical solutions when things don't go as planned.
 
-<a href="https://github.com/Don-Doricent">
-<img src="https://skillicons.dev/icons?i=github" />
-</a>
+## 📍 What I'm Working On
 
-<a href="https://dondoricent.netlify.app">
-🌍 Portfolio Website
-</a>
-</p>
+Right now, I'm:
 
----
+- Finishing the Scrimba Frontend Developer Career Path
+- Getting more comfortable with React, state management, and APIs
+- Building projects without step-by-step tutorials
+- Improving my debugging skills and understanding of JavaScript
 
-## 🧠 Philosophy
+My goal is to become a professional software developer who can confidently build, debug, and maintain applications.
 
-> Consistency > intensity.
+## 🔗 Find Me
 
-Daily reps compound.
+[Portfolio](https://dondoricent.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/donald-doricent/) · [GitHub](https://github.com/Don-Doricent)
